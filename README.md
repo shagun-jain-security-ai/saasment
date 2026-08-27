@@ -1,5 +1,9 @@
 # SaaSment — AI-Powered SaaS Security Posture Management
 
+> **Status: Early / Exploratory**
+> This project is in an immature, initial state. The current implementation is a collection of Python scripts and AI engine for analysis that get the job done but are intentionally simple. There is significant room to make it smarter: skills-based orchestration, richer AI reasoning, a proper CLI, tighter integrations, and more.
+
+
 Assesses security configuration of SaaS applications\tools, maps findings to compliance controls, scores posture per app, and surfaces AI-driven remediation — from a single extensible Python pipeline.
 
 ---
